@@ -1,4 +1,5 @@
 ---
+title: Hackathon
 icon: fas fa-flag
 order: 3
 ---
