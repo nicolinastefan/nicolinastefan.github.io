@@ -8,8 +8,8 @@ tags: [tech-and-meet, ot-security, shodan, media]
 <!-- Add your photo: put it in assets/img/ and uncomment the line below -->
 <!-- ![Tech & Meet session with Gerben Dierick](/assets/img/vrt-session.jpg) -->
 
-**Event:** Tech & Meet, Howest Campus Brugge
-**Speaker:** Gerben Dierick, CISO at VRT
+- **Event:** Tech & Meet, Howest Campus Brugge
+- **Speaker:** Gerben Dierick, CISO at VRT
 
 ## What the session was about
 
