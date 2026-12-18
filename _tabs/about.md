@@ -5,7 +5,7 @@ icon: fas fa-info-circle
 order: 5
 ---
 
-Hi, I'm Nikoly, a cybersecurity student at Howest University of Applied Sciences in Bruges. I'm graduating in June 2027 and I'm most interested in digital forensics, incident response and blue team work.
+Hi, I'm Nicolina Stefan, a cybersecurity student at Howest University of Applied Sciences in Bruges. I'm graduating in June 2027 and I'm most interested in digital forensics, incident response and blue team work.
 
 ## What I work on
 

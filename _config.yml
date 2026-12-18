@@ -14,7 +14,7 @@ timezone: Europe/Brussels
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Nikoly
+title: Nicolina Stefan
 
 tagline: Cybersecurity student at Howest
 
@@ -34,7 +34,7 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Nikoly
+  name: Nicolina Stefan
   email:
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
