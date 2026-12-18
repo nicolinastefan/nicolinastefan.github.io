@@ -1,15 +1,15 @@
 ---
+layout: post
 title: "Securing the Media: Cybersecurity at a National Broadcaster"
 date: 2026-12-08 19:00:00 +0100
-categories: [Events]
-tags: [tech-and-meet, ot-security, shodan, media]
+event: Tech & Meet, Howest Campus Brugge
+speaker: Talk by Gerben Dierick, CISO at VRT
+excerpt: "If a device processes network traffic and has a web interface, it's a computer. Notes on exposed broadcast gear, hardcoded vendor passwords and embargoed footage."
+tags: [OT security, Shodan, media]
 ---
 
 <!-- Add your photo: put it in assets/img/ and uncomment the line below -->
 <!-- ![Tech & Meet session with Gerben Dierick](/assets/img/vrt-session.jpg) -->
-
-- **Event:** Tech & Meet, Howest Campus Brugge
-- **Speaker:** Gerben Dierick, CISO at VRT
 
 ## What the session was about
 

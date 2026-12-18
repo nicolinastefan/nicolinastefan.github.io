@@ -1,4 +1,98 @@
 ---
-layout: home
-# Index page
+layout: default
 ---
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="eyebrow">whoami</p>
+    <h1>Nicolina Stefan</h1>
+    <p class="role">Cybersecurity student at <span class="accent">Howest</span>, Bruges</p>
+    <p class="hero-sub">I build small security tools, run lab environments and write about what I learn. Mostly interested in digital forensics and defensive security. Graduating June 2027.</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="#projects">View projects</a>
+      <a class="btn" href="https://github.com/{{ site.github_username }}">GitHub</a>
+      {% if site.linkedin_url != "" %}<a class="btn" href="{{ site.linkedin_url }}">LinkedIn</a>{% endif %}
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Nicolina Stefan">
+  </div>
+</section>
+
+<section class="wrap section" id="skills">
+  <h2><span class="num">01</span> Skills</h2>
+  <div class="grid grid-4">
+    <div class="card">
+      <h3>Systems &amp; networks</h3>
+      <div class="chips"><span class="chip">Linux</span><span class="chip">Windows</span><span class="chip">Active Directory</span><span class="chip">TCP/IP</span><span class="chip">DNS</span></div>
+    </div>
+    <div class="card">
+      <h3>Offensive</h3>
+      <div class="chips"><span class="chip">Nmap</span><span class="chip">Burp Suite</span><span class="chip">Metasploit</span></div>
+    </div>
+    <div class="card">
+      <h3>Defensive &amp; forensics</h3>
+      <div class="chips"><span class="chip">Wireshark</span><span class="chip">Wazuh</span><span class="chip">Elastic/Kibana</span><span class="chip">Sysmon</span><span class="chip">Honeypots</span></div>
+    </div>
+    <div class="card">
+      <h3>Reverse engineering &amp; dev</h3>
+      <div class="chips"><span class="chip">Ghidra</span><span class="chip">x64dbg</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="projects">
+  <h2><span class="num">02</span> Projects</h2>
+  <div class="grid grid-3">
+    {% for p in site.data.projects %}
+    <div class="card project">
+      <p class="card-tag">{{ p.tag }}</p>
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.desc }}</p>
+      <div class="chips">{% for s in p.stack %}<span class="chip">{{ s }}</span>{% endfor %}</div>
+      {% if p.link %}<a class="card-link" href="{{ p.link }}">View on GitHub &rarr;</a>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section" id="events">
+  <h2><span class="num">03</span> Events</h2>
+  <div class="grid grid-2">
+    {% for post in site.posts limit:4 %}
+    <a class="card event" href="{{ post.url | relative_url }}">
+      <p class="card-tag">{{ post.date | date: "%d %b %Y" }}</p>
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.excerpt | strip_html | truncatewords: 28 }}</p>
+      <span class="card-link">Read reflection &rarr;</span>
+    </a>
+    {% endfor %}
+  </div>
+  <a class="more" href="{{ '/events/' | relative_url }}">All events &rarr;</a>
+</section>
+
+<section class="wrap section">
+  <h2><span class="num">04</span> This year</h2>
+  <div class="grid grid-3">
+    <a class="card" href="{{ '/hackathon/' | relative_url }}">
+      <p class="card-tag">Hackathon</p>
+      <h3>Coming soon</h3>
+      <p>Write-up and photos from the hackathon I take part in this academic year.</p>
+    </a>
+    <a class="card" href="{{ '/podcast/' | relative_url }}">
+      <p class="card-tag">Podcast</p>
+      <h3>Coming soon</h3>
+      <p>A conversation with someone working in cybersecurity.</p>
+    </a>
+    <div class="card">
+      <p class="card-tag">Certifications</p>
+      <h3>Cisco CyberOps Associate</h3>
+      <p>Security monitoring, host and network analysis, and incident response basics.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section contact">
+  <h2><span class="num">05</span> Contact</h2>
+  <p>Looking to talk about security, internships or a podcast episode? Reach out on
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>{% if site.linkedin_url != "" %} or <a href="{{ site.linkedin_url }}">LinkedIn</a>{% endif %}.</p>
+</section>

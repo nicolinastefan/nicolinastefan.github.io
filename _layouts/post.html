@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="page wrap">
+  <a class="back" href="{{ '/events/' | relative_url }}">&larr; All events</a>
+  <p class="eyebrow">{{ page.date | date: "%d %B %Y" }}{% if page.event %} &middot; {{ page.event }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.speaker %}<p class="lead">{{ page.speaker }}</p>{% endif %}
+  {% if page.tags %}<div class="chips">{% for t in page.tags %}<span class="chip">{{ t }}</span>{% endfor %}</div>{% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

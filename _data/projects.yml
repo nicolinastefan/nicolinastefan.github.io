@@ -1,0 +1,26 @@
+- name: CVEHawk
+  tag: Vulnerability management
+  desc: Upload an Nmap XML scan and get the known CVEs for every detected service, matched through the NVD API by CPE. Filter by CVSS score and export to Markdown.
+  stack: [Python, FastAPI, PostgreSQL, NVD API]
+  link: https://github.com/nicolinastefan/cvehawk
+- name: LogSentry
+  tag: Detection
+  desc: Command-line tool that parses SSH auth logs and web access logs to spot brute-force attempts and scanning activity. Pure Python, no dependencies.
+  stack: [Python, CLI]
+  link: https://github.com/nicolinastefan/logsentry
+- name: ScanScribe
+  tag: Pentest reporting
+  desc: Parses Nmap XML, stores the findings in PostgreSQL and turns them into a draft penetration test report.
+  stack: [Python, FastAPI, PostgreSQL, LLM]
+- name: Wazuh SIEM lab
+  tag: Blue team
+  desc: Single-node Wazuh SIEM for a fictional company network, with agents on Windows 11, Debian and AlmaLinux, plus Sysmon, PowerShell logging and auditd. Tested against a written test plan.
+  stack: [Wazuh, Sysmon, auditd, VMware]
+- name: FSEvents timeline parser
+  tag: Forensics
+  desc: Builds a timeline of file system activity from macOS FSEvents logs.
+  stack: [Python, macOS forensics]
+- name: EVTX triage tool
+  tag: Forensics
+  desc: Pulls the interesting events out of Windows event logs for a quick first look during an investigation.
+  stack: [Python, Windows forensics]

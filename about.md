@@ -1,15 +1,17 @@
 ---
+layout: page
 title: About
-# the default layout is 'page'
-icon: fas fa-info-circle
-order: 5
+permalink: /about/
+eyebrow: cat about.md
 ---
 
-Hi, I'm Nicolina Stefan, a cybersecurity student at Howest University of Applied Sciences in Bruges. I'm graduating in June 2027 and I'm most interested in digital forensics, incident response and blue team work.
+<img class="about-photo" src="/assets/img/profile.jpg" alt="Nicolina Stefan" width="220">
+
+Hi, I'm Nicolina Stefan, a cybersecurity student at Howest University of Applied Sciences in Bruges. I'm graduating in June 2027 and I'm most interested in digital forensics and defensive security.
 
 ## What I work on
 
-At Howest my courses cover penetration testing, web security, network security, security governance and datacenter virtualization. Outside of class I build small tools that solve problems I ran into during labs. Most of them are on my [GitHub](https://github.com/nicolinastefan) and on the [Projects](/projects/) page.
+At Howest my courses cover penetration testing, web security, network security, security governance and datacenter virtualization. Outside of class I build small tools that solve problems I ran into during labs. Most of them are on my [GitHub](https://github.com/nicolinastefan) and on the [Projects](/#projects) section of this site.
 
 ## Skills
 
